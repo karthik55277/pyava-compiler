@@ -1,0 +1,11 @@
+// Example 6: Python-style untyped variables
+x = 10;
+y = 20;
+z = x + y;
+print(z);
+
+// String concatenation
+s = "Hello ";
+t = "World";
+print(s);
+print(t);

@@ -1,0 +1,9 @@
+// Example 3: While loop
+int counter = 0;
+
+while (counter < 5) {
+    print(counter);
+    counter = counter + 1;
+}
+
+print(100);

@@ -1,0 +1,22 @@
+// Example 9: Try-Catch Error Handling
+// Demonstrates exception handling with try-catch blocks
+
+try {
+    int x = 10;
+    int y = 0;
+    int result = x / y;  // May cause division by zero
+    print(result);
+} catch (DivisionError error) {
+    print("Error: Cannot divide by zero");
+}
+
+// Try-catch with multiple handlers
+try {
+    int a = 5;
+    int b = 10;
+    print(a + b);
+} catch (ValueError err) {
+    print("Value error occurred");
+} catch (RuntimeError err) {
+    print("Runtime error occurred");
+}

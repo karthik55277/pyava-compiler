@@ -1,0 +1,12 @@
+// Example 2: If-else statement
+int x = 10;
+
+if (x > 5) {
+    print(100);
+} else {
+    print(0);
+}
+
+if (x == 10) {
+    print(1);
+}

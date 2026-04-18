@@ -1,0 +1,12 @@
+// Example 8: Multiple operations
+int a = 10;
+int b = 20;
+int c = 30;
+
+int result1 = a + b * c;
+int result2 = (a + b) * c;
+int result3 = a % b;
+
+print(result1);
+print(result2);
+print(result3);

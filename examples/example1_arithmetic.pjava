@@ -1,0 +1,6 @@
+// Example 1: Simple arithmetic and printing
+int a = 5;
+int b = 3;
+int sum = a + b;
+print(sum);
+print(a * b);

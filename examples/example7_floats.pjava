@@ -1,0 +1,5 @@
+// Example 7: Complex expressions
+float pi = 3.14;
+int radius = 5;
+float area = pi * radius * radius;
+print(area);

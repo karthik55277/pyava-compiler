@@ -1,0 +1,23 @@
+// Example 10: Import Statements
+// Demonstrates importing modules and packages
+
+import math;
+import json as j;
+from collections import Counter;
+from os import path as p;
+
+// Using imported modules
+int pi = 3;
+int result = pi * pi;
+print(result);
+
+// Multiple imports
+import sys;
+import time;
+
+int counter = 0;
+int limit = 5;
+while (counter < limit) {
+    print(counter);
+    counter = counter + 1;
+}
